@@ -141,7 +141,7 @@ export default async function Image() {
         >
           <span>dendrux.dev</span>
           <span>·</span>
-          <span>v0.6.0</span>
+          <span>v0.8.0</span>
           <span>·</span>
           <span>Apache 2.0</span>
         </div>
